@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: blanchedalmond;
+        }
+
+        #img {
+            margin-left: 42%;
+
+        }
+
+        button {
+            width: 15%;
+            height: 20%;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Set time output</h1>
+    <button onclick="by()"> click</button>
+    <p id="para"> Show the Image</p>
+    <img id='img' src="f1.jpeg" alt="Loading...">
+
+    <button class="title" onclick="startCounter()">count</button>
+    <p id="callback"> Focus On your courier... </p>
+      <p id="hello">
+        <p id="promise">
+        <p id="error">
+
+        <script>
+
+            img.style.display = "none"
+
+            function by() {
+                document.getElementById("para").textContent = "Brat bitt";
+                alert("Process Running");
+
+
+                setTimeout(() => {
+                    document.getElementById("img");
+                    img.style.display = "block";
+                }, 4000);
+            }
+
+
+
+            function startCounter() {
+                let counter = 0;
+
+
+                const intervalId = setInterval(() => {
+                    counter++;
+                    document.getElementById("jain").textContent = counter;
+                }, 1000);
+            }
+
+
+
+            // Function that accepts a callback
+            function call(a, b, callback) {
+                let sum = a + b;
+                callback(sum);
+            }
+
+            // Callback function
+            function main(result) {
+                document.getElementById("hello").innerHTML += `Sum of the result: ${result}<br>`;
+            }
+
+            // Call the function
+            call(5, 10, main);
+
+            // Create a Promise
+            let x = 0;
+            let promise = new Promise(function (resolve, reject) {
+                if (x === 0) {
+                    resolve("Promise resolved successfully!");
+                } else {
+                    reject("Promise rejected!");
+                }
+            });
+
+            // Handle the Promise
+            promise
+                .then(function (value) {
+                    document.getElementById("promise").innerHTML = value;
+                })
+                .catch(function (error) {
+                    document.getElementById("error").innerHTML = error;
+                });
+
+
+
+
+
+
+        </script>
+</body>
+
+</html>
